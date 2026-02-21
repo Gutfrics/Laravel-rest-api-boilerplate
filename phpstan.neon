@@ -1,0 +1,13 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app
+        - routes
+        - database
+    level: 6
+    tmpDir: storage/phpstan
+    checkModelProperties: true
+    parallel:
+        maximumNumberOfProcesses: 1
